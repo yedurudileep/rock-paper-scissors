@@ -1,0 +1,158 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(
+    135deg,
+    #0f172a,
+    #1e293b,
+    #0f172a
+  );
+  min-height: 100vh;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.game-card {
+  width: 100%;
+  max-width: 550px;
+  padding: 35px;
+  border-radius: 25px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(20px);
+  text-align: center;
+  color: white;
+  box-shadow:
+    0 0 30px rgba(0, 255, 255, 0.2),
+    0 0 60px rgba(0, 255, 255, 0.1);
+}
+
+.game-card h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.game-card h2 {
+  margin-bottom: 30px;
+  color: #38bdf8;
+}
+
+.buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.buttons button {
+  padding: 15px 25px;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: 600;
+  transition: 0.3s ease;
+  background: linear-gradient(
+    135deg,
+    #06b6d4,
+    #2563eb
+  );
+  color: white;
+}
+
+.buttons button:hover {
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 10px 25px rgba(37, 99, 235, 0.5);
+}
+
+.choices {
+  margin-top: 25px;
+  font-size: 18px;
+  color: #e2e8f0;
+}
+
+.result {
+  margin-top: 20px;
+  font-size: 28px;
+  font-weight: bold;
+  color: #22c55e;
+}
+
+.score-board {
+  margin-top: 30px;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.score {
+  width: 120px;
+  padding: 20px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.score h3 {
+  font-size: 2rem;
+  margin-bottom: 5px;
+}
+
+.win {
+  border: 2px solid #22c55e;
+}
+
+.tie {
+  border: 2px solid #facc15;
+}
+
+.loss {
+  border: 2px solid #ef4444;
+}
+
+.reset-btn {
+  margin-top: 30px;
+  padding: 14px 30px;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: bold;
+  background: linear-gradient(
+    135deg,
+    #ef4444,
+    #dc2626
+  );
+  color: white;
+  transition: 0.3s;
+}
+
+.reset-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(239, 68, 68, 0.5);
+}
+
+@media (max-width: 600px) {
+  .buttons {
+    flex-direction: column;
+  }
+
+  .buttons button {
+    width: 100%;
+  }
+
+  .score-board {
+    flex-direction: column;
+    align-items: center;
+  }
+}
